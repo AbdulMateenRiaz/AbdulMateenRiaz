@@ -1,16 +1,25 @@
-## Hi there 👋
+# 💫 About Me:
+ Hi, I'm Abdul Mateen Riaz<br><br>I'm an Artificial Intelligence undergraduate with a passion for building intelligent software, AI-powered automation, and cybersecurity solutions that solve real-world problems. I enjoy turning ideas into practical applications by combining AI, software engineering, and modern web technologies.<br><br>My interests span across Machine Learning, AI Agents, Large Language Models (LLMs), Intelligent Automation, Full-Stack Development, and Cybersecurity**. I believe technology should not only be innovative but also useful, scalable, and capable of creating measurable impact.<br><br>Currently, I'm focused on expanding my expertise in AI engineering while developing projects that integrate autonomous agents, modern backend systems, and cloud deployment.<br><br> 🚀 What I'm Working On<br><br>🤖 Building AI-powered applications and intelligent automation systems<br>🔐 Developing cybersecurity-focused AI solutions<br>🌐 Creating scalable full-stack web applications<br>📊 Learning advanced Machine Learning and Deep Learning techniques<br>☁️ Exploring cloud deployment, DevOps, and modern software architecture<br>🧠 Experimenting with LLMs, AI agents, and workflow automation<br><br>💻 Technical Skills<br><br>Programming Languages<br><br>* Python<br>* JavaScript<br>* Java<br>* C++<br>* SQL<br><br>Artificial Intelligence<br><br>* Machine Learning<br>* Large Language Models (LLMs)<br>* AI Agents<br>* Prompt Engineering<br>* Natural Language Processing (Learning)<br>* Deep Learning (Learning)<br><br>Web Development<br><br>* HTML<br>* CSS<br>* JavaScript<br>* Node.js<br>* Express.js<br>* REST APIs<br><br>Databases<br><br>* PostgreSQL<br>* MySQL<br>* Prisma ORM<br><br>Tools & Technologies<br><br>* Git & GitHub<br>* VS Code<br>* Docker (Learning)<br>* Render<br>* Vercel<br>* Railway<br>* Postman<br><br>Other Skills<br><br>* Software Development<br>* Problem Solving<br>* API Integration<br>* SEO & Digital Marketing<br>* Technical Documentation<br><br>🎯 Career Vision<br><br>My goal is to become an **AI Engineer** who develops intelligent systems capable of automating complex tasks, improving security, and solving meaningful real-world problems. I'm particularly interested in AI-powered cybersecurity, autonomous agents, and software that enhances productivity for businesses and developers.<br><br>I believe continuous learning, building practical projects, and contributing to open-source software are the best ways to grow as an engineer.<br><br> Currently Learning<br><br>* Advanced Machine Learning<br>* Deep Learning<br>* Generative AI<br>* AI Agent Architecture<br>* Cloud Computing<br>* Docker & Kubernetes<br>* System Design<br>* Secure Software Development<br><br>🤝 Let's Connect<br><br>I'm always interested in collaborating on open-source projects, AI applications, developer tools, and innovative software ideas. If you're working on something exciting, I'd love to connect, learn, and contribute.<br><br>
 
-<!--
-**AbdulMateenRiaz/AbdulMateenRiaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/abdul-mateen-riaz-1bb15b294) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/eenmat34) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Mat een) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:eenmat34@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=AbdulMateenRiaz&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=AbdulMateenRiaz&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=AbdulMateenRiaz&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=AbdulMateenRiaz&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+
+---
+[![](https://komarev.com/ghpvc/?username=AbdulMateenRiaz&icon=0&color=0)](https://visitcount.itsvg.in)
+
+  ## 💰 You can help me by Donating
+  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/infomuneeb8585@gmail.com) 
+
+  
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
